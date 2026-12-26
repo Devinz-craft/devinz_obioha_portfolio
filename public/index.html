@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Obioha — Project Management &amp; Data</title>
+  <meta name="description" content="Explore Daniel Obioha’s work in project management, data analysis, data engineering and machine learning.">
+  <meta name="theme-color" content="#f3ece0">
+  <meta property="og:title" content="Daniel Obioha — Data portfolio">
+  <meta property="og:description" content="Construction planning, sales dashboards, SQL data preparation and machine learning by Daniel Obioha.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/bricolage.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/instrument.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="work.js"></script>
+  <noscript><style>.filters, #menu, #theme, #pause { display: none } #projects a { text-decoration: underline } </style></noscript>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24">
+      <path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .6A11.63 11.63 0 0 0 8.33 23.27c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.26.74-1.55-2.57-.29-5.29-1.29-5.29-5.75 0-1.27.46-2.31 1.2-3.13-.12-.29-.52-1.48.11-3.09 0 0 .98-.31 3.2 1.19a11.02 11.02 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.61.23 2.8.11 3.09.75.82 1.2 1.86 1.2 3.13 0 4.47-2.72 5.45-5.31 5.74.42.36.79 1.07.79 2.15v3.18c0 .31.21.67.8.56A11.63 11.63 0 0 0 12 .6Z"/>
+    </symbol>
+    <symbol id="linkedin" fill-rule="evenodd" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M3 1.2A1.8 1.8 0 0 0 1.2 3v18A1.8 1.8 0 0 0 3 22.8h18a1.8 1.8 0 0 0 1.8-1.8V3A1.8 1.8 0 0 0 21 1.2ZM6.3 4.3a1.91 1.91 0 1 1 0 3.82 1.91 1.91 0 0 1 0-3.82ZM4.65 9.5h3.3v10h-3.3Zm5.45 0h3.18v1.37h.04a3.5 3.5 0 0 1 3.14-1.64c3.35 0 3.97 2.13 3.97 4.94v5.33H17.1v-4.73c0-1.12-.02-2.59-1.62-2.59-1.62 0-2.06 1.23-2.06 2.51v4.81H10.1Z"/>
+    </symbol>
+    <symbol id="close-icon" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" fill="none" stroke-width="2"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="#top" aria-label="Daniel Obioha home">Daniel Obioha</a>
+      <button id="menu" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false"></button>
+      <nav id="nav" aria-label="Main">
+        <a id="first-link" href="#value">What I Bring</a><a href="#about">About Me</a>
+        <a href="#competencies">Core Competencies</a><a href="#work">Selected Projects</a><a href="#contact">Contacts</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="name">
+      <div>
+        <p class="hello">Hi, I’m</p>
+        <h1 id="name">Daniel Obioha</h1>
+        <p class="lead">I’m a project manager and data analyst. I help teams track costs and schedules, use SQL and Power BI to spot sales trends, and model customer behaviour in Python.</p>
+        <div class="actions">
+          <a class="button" href="#work">View projects</a>
+          <a class="button light" href="#history">My experience</a>
+          <a class="social" href="https://github.com/Devinz-craft" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+          <a class="social blue" href="https://www.linkedin.com/in/daniel-obioha-38a5a2232/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+        </div>
+      </div>
+      <div class="diagram panel" id="workflow">
+        <div class="stages" role="img" aria-label="Pizza Hub workflow. I cleaned order records, grouped them by weekday, then visualised the totals. Friday had the most orders.">
+          <div><strong>Collect</strong><div class="stage"><svg viewBox="0 0 84 86" aria-hidden="true"><rect x="5" y="13" width="74" height="60" rx="6" fill="var(--sheet)" stroke="var(--line)"/><path fill="#806b53" d="M5 19q0-6 6-6h62q6 0 6 6v7H5z"/><text x="42" y="22" fill="white">Orders</text>
+          <rect x="10" y="30" width="19" height="7" rx="1.5" fill="#cd9651"/><rect x="32" y="30" width="19" height="7" rx="1.5" fill="#b76d41"/><rect x="54" y="30" width="19" height="7" rx="1.5" fill="#b95a40"/><rect x="10" y="40" width="19" height="7" rx="1.5" fill="#7c8d79"/><rect x="32" y="40" width="19" height="7" rx="1.5" fill="#796a51"/><rect x="54" y="40" width="19" height="7" rx="1.5" fill="#cd9651"/><rect x="10" y="50" width="19" height="7" rx="1.5" fill="#b76d41"/><rect x="32" y="50" width="19" height="7" rx="1.5" fill="#b95a40"/><rect x="54" y="50" width="19" height="7" rx="1.5" fill="#7c8d79"/><rect x="10" y="60" width="19" height="7" rx="1.5" fill="#796a51"/><rect x="32" y="60" width="19" height="7" rx="1.5" fill="#cd9651"/><rect x="54" y="60" width="19" height="7" rx="1.5" fill="#b76d41"/></svg></div><small>Order records</small></div>
+          <div><strong>Clean</strong><div class="stage"><svg viewBox="0 0 84 86" aria-hidden="true"><path d="M11 17h62L49 45v19l-14 7V45z" fill="#a1c6ba" stroke="#2f706a" stroke-width="2" stroke-linejoin="round"/><circle cx="59" cy="58" r="15" fill="#336e6b"/><path d="m52 58 5 5 9-10" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/></svg></div><small>Check fields</small></div>
+          <div><strong>Group</strong><div class="stage"><svg viewBox="0 0 84 86" aria-hidden="true"><g transform="translate(18 5)"><rect width="48" height="24" rx="4" fill="var(--sheet)" stroke="var(--line)"/><rect width="48" height="8" rx="3" fill="#b38642"/><path d="M6 13h12m4 0h11M6 19h12m4 0h11" stroke="#d2ad72" stroke-width="4"/></g><g transform="translate(4 30)"><rect width="76" height="24" rx="4" fill="var(--sheet)" stroke="var(--line)"/><rect width="76" height="8" rx="3" fill="#35756f"/><path d="M6 13h12m4 0h11M6 19h12m4 0h11M38 13h14m4 0h14M38 19h14m4 0h14" stroke="#87b4ac" stroke-width="4"/></g><g transform="translate(18 55)"><rect width="48" height="24" rx="4" fill="var(--sheet)" stroke="var(--line)"/><rect width="48" height="8" rx="3" fill="#b38642"/><path d="M6 13h12m4 0h11M6 19h12m4 0h11" stroke="#d2ad72" stroke-width="4"/></g></svg></div><small>By weekday</small></div>
+          <div><strong>Analyse</strong><div class="stage"><svg viewBox="0 0 84 86" aria-hidden="true"><path d="M5 10v59h75" stroke="currentColor" stroke-width="1.4" fill="none"/><rect class="bar" x="10" width="7" rx="1.5" height="37.7" y="30.3" fill="#3b837c"/><rect class="bar" x="20" width="7" rx="1.5" height="40.6" y="27.4" fill="#3b837c"/><rect class="bar" x="30" width="7" rx="1.5" height="43.5" y="24.5" fill="#3b837c"/><rect class="bar" x="40" width="7" rx="1.5" height="43.5" y="24.5" fill="#3b837c"/><rect class="bar" x="50" width="7" rx="1.5" height="46.4" y="21.6" fill="#3b837c"/><rect class="bar" x="60" width="7" rx="1.5" height="50.75" y="17.25" fill="#bd833e"/><rect class="bar" x="70" width="7" rx="1.5" height="46.4" y="21.6" fill="#3b837c"/><text x="44" y="81" fill="currentColor">Fri · 3.5k</text></svg></div><small>Find peak days</small></div>
+        </div>
+        <button id="pause" type="button" title="Pause animation" aria-label="Pause animation"><svg viewBox="0 0 18 18" aria-hidden="true"><path class="pause-icon" d="M5 3h3v12H5zm5 0h3v12h-3z"/><path class="play-icon" d="M5 2v14l10-7z"/></svg></button>
+      </div>
+    </section>
+    <section class="wrap section" tabindex="-1" id="value">
+      <h2>What I Would Bring to Your Organization</h2>
+      <div class="offers">
+        <article class="panel"><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M10 4v5m12-5v5M4 13h24M10 18h7m-3 5h8"/></svg><h3>Project cost control</h3><p>I check expenses against purchase orders and track progress against the schedule, so your team can spot cost overruns early.</p></article>
+        <article class="panel"><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5m0 22h23M11 22v-6m6 6V9m6 13V5"/></svg><h3>Reports for daily decisions</h3><p>Which days need more staff? Did selling more units improve profit? I build dashboards that let teams check the numbers behind those decisions.</p></article>
+        <article class="panel"><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="25" r="3"/><circle cx="26" cy="25" r="3"/><circle cx="16" cy="17" r="3"/><path d="M16 9v5m-2.5 5L8 23m10.5-4 5.5 4M9 25h14"/></svg><h3>Clear model evaluation</h3><p>One model I tested was 87% accurate overall but identified only 63% of the higher-income group. I check group results to show where predictions fall short.</p></article>
+      </div>
+    </section>
+    <section class="wrap section" tabindex="-1" id="about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="bio">
+          <p>My background is in <strong>project management</strong>. During my internship at the Federal Airports Authority of Nigeria, I worked with construction schedules and purchase orders. That experience taught me to ask what a team needs to decide before I start a report.</p>
+          <p>At Axon Clinical Research, I used <strong>SQL and Tableau</strong> to study product usage and support planning for clinical studies. My independent projects explore retail sales, data quality and machine learning.</p>
+        </div>
+        <aside class="panel profile">
+          <img src="assets/daniel-obioha.jpg" loading="lazy" width="88" height="108" alt="Daniel Obioha">
+          <dl><dt>Education</dt><dd>BSc in Project Management, 2025</dd>
+          <dt>Focus</dt><dd>Project delivery, reporting and data science</dd></dl>
+        </aside>
+      </div>
+      <div id="history" class="history"><div><h3>Work</h3>
+        <div class="timeline">
+        <article>
+          <div><h3>Project Management Intern</h3><time datetime="2024-10">Oct 2024</time></div>
+          <h4>Federal Airports Authority of Nigeria</h4>
+          <p>I checked construction expenses against purchase orders and helped update schedules and reports on budgets, progress and labour.</p>
+        </article>
+        <article>
+          <div><h3>Business Development Specialist</h3><time datetime="2023-10">Oct 2023</time></div>
+          <h4>Axon Clinical Research</h4>
+          <p>I used SQL to study product usage and built Tableau reports to help plan patient recruitment and clinical study sites.</p>
+        </article>
+        <article>
+          <div><h3>Website Editor</h3><time datetime="2022-12">Dec 2022</time></div>
+          <h4>German Academic &amp; Logistic Services</h4>
+          <p>I managed website content, created graphics and handled routine maintenance.</p>
+        </article>
+      </div>
+    
+      </div>
+      <div><h3>Education</h3><div class="timeline"><article><time datetime="2025-09">Sep 2025</time><h3>BSc in Project Management</h3></article></div></div></div>
+    </section>
+    <section class="wrap section" tabindex="-1" id="competencies">
+      <h2>Core Competencies</h2>
+      <div class="skills">
+        <a class="skill-link" href="#work" data-group="pm" aria-label="View Project Management projects">
+          <h3>Project Management <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <div class="chips"><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M10 4v5m12-5v5M4 13h24M10 18h7m-3 5h8"/></svg>Scheduling</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5m0 22h23M11 22v-6m6 6V9m6 13V5"/></svg>Budget tracking</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="11" ry="4"/><path d="M5 8v16c0 5.4 22 5.4 22 0V8M5 16c0 5.4 22 5.4 22 0"/></svg>Reporting</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="25" r="3"/><circle cx="26" cy="25" r="3"/><circle cx="16" cy="17" r="3"/><path d="M16 9v5m-2.5 5L8 23m10.5-4 5.5 4M9 25h14"/></svg>Requirements</span></div>
+        </a>
+        <a class="skill-link" href="#work" data-group="analysis" aria-label="View Data Analysis projects">
+          <h3>Data Analysis <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <div class="chips"><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5m0 22h23M11 22v-6m6 6V9m6 13V5"/></svg>Excel</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="11" ry="4"/><path d="M5 8v16c0 5.4 22 5.4 22 0V8M5 16c0 5.4 22 5.4 22 0"/></svg>Power BI</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="25" r="3"/><circle cx="26" cy="25" r="3"/><circle cx="16" cy="17" r="3"/><path d="M16 9v5m-2.5 5L8 23m10.5-4 5.5 4M9 25h14"/></svg>SQL</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M10 4v5m12-5v5M4 13h24M10 18h7m-3 5h8"/></svg>Tableau</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5m0 22h23M11 22v-6m6 6V9m6 13V5"/></svg>R</span></div>
+        </a>
+        <a class="skill-link" href="#work" data-group="engineering" aria-label="View Data Engineering projects">
+          <h3>Data Engineering <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <div class="chips"><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="11" ry="4"/><path d="M5 8v16c0 5.4 22 5.4 22 0V8M5 16c0 5.4 22 5.4 22 0"/></svg>MySQL</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="25" r="3"/><circle cx="26" cy="25" r="3"/><circle cx="16" cy="17" r="3"/><path d="M16 9v5m-2.5 5L8 23m10.5-4 5.5 4M9 25h14"/></svg>Python</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M10 4v5m12-5v5M4 13h24M10 18h7m-3 5h8"/></svg>pandas</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5m0 22h23M11 22v-6m6 6V9m6 13V5"/></svg>SQL views</span></div>
+        </a>
+        <a class="skill-link" href="#work" data-group="ml" aria-label="View Machine Learning projects">
+          <h3>Machine Learning <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+          <div class="chips"><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="25" r="3"/><circle cx="26" cy="25" r="3"/><circle cx="16" cy="17" r="3"/><path d="M16 9v5m-2.5 5L8 23m10.5-4 5.5 4M9 25h14"/></svg>scikit-learn</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M10 4v5m12-5v5M4 13h24M10 18h7m-3 5h8"/></svg>NumPy</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5m0 22h23M11 22v-6m6 6V9m6 13V5"/></svg>Jupyter</span><span><svg class="line-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="11" ry="4"/><path d="M5 8v16c0 5.4 22 5.4 22 0V8M5 16c0 5.4 22 5.4 22 0"/></svg>Clustering</span></div>
+        </a>
+      </div>
+    </section>
+    <section class="wrap section" tabindex="-1" id="work">
+      <h2>Selected Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-group="all" aria-pressed="true" aria-controls="projects">All</button>
+        <button type="button" data-group="pm" aria-pressed="false" aria-controls="projects">Project Management</button>
+        <button type="button" data-group="analysis" aria-pressed="false" aria-controls="projects">Data Analysis</button>
+        <button type="button" data-group="engineering" aria-pressed="false" aria-controls="projects">Data Engineering</button>
+        <button type="button" data-group="ml" aria-pressed="false" aria-controls="projects">Machine Learning</button>
+      </div>
+      <p class="sr-only" id="status" role="status"></p>
+      <div id="projects">
+        <a data-id="faan" data-group="pm" href="https://github.com/Devinz-craft/Devinz-craft-Portfolio#work-experienece">FAAN construction planning</a>
+        <a data-id="gifts" data-group="pm" href="https://github.com/Devinz-craft/Developing-a-Black-Friday-Python-Scraper-for-a-Non-Profit-Charity-Organization">Holiday gift sourcing</a>
+        <a data-id="pizza" data-group="analysis" href="https://github.com/Devinz-craft/Pizza_Hub">Pizza Hub sales</a>
+        <a data-id="regional" data-group="analysis" href="https://github.com/Devinz-craft/-Regional_Sales_Analysis.">Regional sales</a>
+        <a data-id="fashion" data-group="analysis" href="https://github.com/Devinz-craft/Fashion_Sales_Dashbard">Fashion House sales</a>
+        <a data-id="furniture" data-group="analysis" href="https://github.com/Devinz-craft/Furniture_Sales_Dashboard">Furniture orders</a>
+        <a data-id="layoffs" data-group="engineering" href="https://github.com/Devinz-craft/MYSQL_PROJECTS-">Global layoffs</a>
+        <a data-id="social" data-group="engineering" href="https://github.com/Devinz-craft/Udacity-Investigating-WeRateDogs-Twitters-page-">WeRateDogs data preparation</a>
+        <a data-id="income" data-group="ml" href="https://github.com/Devinz-craft/Income-Classifier">Income classification</a>
+        <a data-id="clusters" data-group="ml" href="https://github.com/Devinz-craft/K-Means---Hierarchical-Clustering-">Customer segmentation</a>
+      </div>
+      <a class="repo-link" href="https://github.com/Devinz-craft?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </section>
+  </main>
+  <article class="wrap" id="study" hidden tabindex="-1">
+    <a class="return" id="close" href="#work">← Back to projects</a>
+    <div id="study-body"></div>
+  </article>
+  <footer class="wrap section" tabindex="-1" id="contact">
+    <h2>Contacts</h2>
+    <div class="contact-main panel">
+      <h3>Have a project or role in mind? Let’s talk.</h3>
+      <div class="chips">
+        <a href="https://github.com/Devinz-craft" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/daniel-obioha-38a5a2232/" target="_blank" rel="noopener"><svg class="blue" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <div class="colophon">© 2026 Daniel Obioha <a href="#top">Back to top ↑</a></div>
+  </footer>
+  <button id="theme" aria-label="Switch to night mode" title="Night mode" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M20 4l-2 2M6 18l-2 2"/></g></svg>
+  </button>
+  <dialog id="zoom" aria-label="Dashboard image">
+    <button id="zoom-close" type="button" aria-label="Close dashboard"><svg aria-hidden="true"><use href="#close-icon"/></svg></button>
+    <img id="zoom-image" alt="" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
+  </dialog>
+</body>
+</html>
